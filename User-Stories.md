@@ -59,7 +59,7 @@
     * I can view the content of the playlist, as well as the associated songs.
       * So that I can view and interact with the playlists of other users.
 
-### Updating Recipes
+### Updating playlists
 
 * As a logged in user, I want to be able to edit my playlists by clicking an Edit button associated with the playlists on the individual playlist's page.
   * When I'm on the `/playlists/:id` pages:
@@ -72,6 +72,36 @@
   * When I'm on the `/playlists/:id` pages:
     * I can click "Delete" to permanently delete a playlist I have posted.
       * So that when I realize I don't need that grouping of songs, I can delete it.
+
+## Reviews
+
+### Create reviews
+
+* As a logged in user, I want to be able to create reviews for a playlist
+  * When I'm on an individual playlists page:
+    * I can create a review for that playlist
+      * So that I make reviews for any playlist
+
+### Viewing reviews
+
+* As a logged in _or_ logged out user, I want to be able to view all reviews.
+  * When I'm on the `/playlist/:id` page:
+    * I can view all of the reviews for the playlist
+      * So that I can read what other people think about the playlist
+
+### Updating reviews
+
+* As a logged in user, I want to be able to edit my reviews
+  * When I'm on the `/playlist/:id`, or `/users/:id/reviews` pages:
+    * I can edit my reviews
+      * So that I can fix any errors I make when reviewing a playlist
+
+### Deleting reviews
+
+* As a logged in user, I want to be able to delete my reviews
+  * When I'm on the `/users/:id/reviews` or the `/playlist/:id` pages:
+    * I can delete my review
+      * So that when I realize I actually don't like a playlist, I can remove remove my review
 
 ## Songs
 
