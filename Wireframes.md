@@ -4,7 +4,7 @@
 
 ### Logged out splash page
 
-![image](https://github.com/CaSandraSmith/Lofy/assets/123069069/22903c4f-57f6-49cb-9525-9978976358e4)
+
 
 #### Logged out explore page
 
@@ -38,13 +38,9 @@
 
 ![image](https://github.com/CaSandraSmith/Lofy/assets/123069069/c6f192d8-8a29-436d-8e7d-e1d926e1b96b)
 
-## Songs
+## Reviews
 
-### Song details
 
-![image](https://github.com/CaSandraSmith/Lofy/assets/123069069/29c65129-eb64-498b-925c-252f8d85db7a)
-
-![image](https://github.com/CaSandraSmith/Lofy/assets/123069069/168733aa-c3b9-4e0c-bc4c-cf24022a8f7d)
 
 
 
