@@ -22,25 +22,30 @@ Lofy, a clone of Spotify, is a music-listening app for users to share their favo
 * Logged in users can view their all of their playlists.
 * All users can view other users playlists
 
-## Songs
+
+## 3. Reviews
+
+* Logged in and logged out users can see reviews on playlists
+* Logged in users can create reviews on playlists
+* Logged in users can edit their own reviews
+* Logged in users can delete their own reviews
+
+## 4. Continuous play while navigating site and songs
+
 * Logged in users can save songs to their profile
 * Logged in users can save songs to multiple playlists
 * Logged in users can move songs from one playlist to another
 * Logged in users can remove songs from their profile
-
-## 3. Search
-
-* Logged in users can search for other songs, playlists, and musicians
-
-## 4. Continuous play while navigating site
-
 * Once a user starts a song, it will play until completion, unless a user stops it
 * When playing from a playlist or album, the next song in that playlist or album will begin once the previous song has finished playing
 
 ## 5. Following playlists/Friending users
+
 * Users can follow other users
 * Users can follow other playlists
 
 ## 6. Bonus Features
+
+* Logged in users can search for other songs, playlists, and musicians
 * Shuffle play
 * Explore page (Once a user follows another user, or another playlist, that user's saved songs will show up in their homepage)
