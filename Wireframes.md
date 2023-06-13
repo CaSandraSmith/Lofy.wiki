@@ -12,3 +12,5 @@
 ![8](https://github.com/CaSandraSmith/Lofy/assets/123069069/6d0abcaa-7444-4808-b394-eaada8e2781c)
 ![9](https://github.com/CaSandraSmith/Lofy/assets/123069069/d841fbed-b037-4394-a557-b1c29eb9d924)
 ![10](https://github.com/CaSandraSmith/Lofy/assets/123069069/8823dd80-1461-43c6-9031-2e84df33b8a9)
+
+![image](https://github.com/CaSandraSmith/Lofy/assets/123069069/7ea0c8ff-52b7-4cf2-9480-565df91f6b03)
