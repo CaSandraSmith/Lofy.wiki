@@ -1,5 +1,6 @@
 # Database Schema Design
 
-![Lofy Diagram](https://github.com/CaSandraSmith/Lofy/assets/123069069/c2d21b00-d28b-40ac-bf65-4939967fa210)
+![Lofy Diagram (1)](https://github.com/CaSandraSmith/Lofy/assets/123069069/74ab98a0-d873-40d4-a01b-7501e5fae6ac)
+
 
 
